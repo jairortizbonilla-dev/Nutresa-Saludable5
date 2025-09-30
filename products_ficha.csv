@@ -1,0 +1,4 @@
+product_id,name,brand,ingredientes,alergenos,porcion_g,calorias,grasas,azucares,sodio,proteinas,etiquetas,url_imagen
+001,Chocolate X,Nutresa,"azucar,cacao,leche","lacteos",30,150,8,12,40,2,"contiene_lacteos",https://example.com/img/001.jpg
+002,Cereal Y,Nutresa,"avena,azucar,tocopherol","gluten",40,180,6,10,120,4,"con_gluten",https://example.com/img/002.jpg
+003,Crema Cacahuate Z,Nutresa,"cacahuate,aceite,sal","frutos_secos",15,95,8,1,35,4,"sin_lacteos",https://example.com/img/003.jpg
